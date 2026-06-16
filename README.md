@@ -40,6 +40,7 @@ No server-side code is required. The entire application runs in the browser and 
 ## Features
 
 **Public Site**
+
 - Responsive grid layout for browsing posts
 - Real-time search filtering
 - Full article view with reading progress indicator
@@ -48,6 +49,7 @@ No server-side code is required. The entire application runs in the browser and 
 - Skeleton loading states and toast notifications
 
 **Admin Dashboard**
+
 - Email/password authentication
 - Post creation, editing, and deletion
 - Comment moderation across all posts
@@ -111,12 +113,12 @@ No programming knowledge is required to set up and use this platform.
 
 ```javascript
 const firebaseConfig = {
-    apiKey: "AIzaSy...",
-    authDomain: "your-project.firebaseapp.com",
-    projectId: "your-project-id",
-    storageBucket: "your-project.appspot.com",
-    messagingSenderId: "123456789",
-    appId: "1:123456789:web:abcdef"
+  apiKey: "AIzaSy...",
+  authDomain: "your-project.firebaseapp.com",
+  projectId: "your-project-id",
+  storageBucket: "your-project.appspot.com",
+  messagingSenderId: "123456789",
+  appId: "1:123456789:web:abcdef",
 };
 ```
 
@@ -138,12 +140,12 @@ This is the account you will use to access `admin.html`.
 
 ```javascript
 const firebaseConfig = {
-    apiKey: "REPLACE_WITH_YOUR_API_KEY",
-    authDomain: "REPLACE_WITH_YOUR_AUTH_DOMAIN",
-    projectId: "REPLACE_WITH_YOUR_PROJECT_ID",
-    storageBucket: "REPLACE_WITH_YOUR_STORAGE_BUCKET",
-    messagingSenderId: "REPLACE_WITH_YOUR_MESSAGING_SENDER_ID",
-    appId: "REPLACE_WITH_YOUR_APP_ID"
+  apiKey: "REPLACE_WITH_YOUR_API_KEY",
+  authDomain: "REPLACE_WITH_YOUR_AUTH_DOMAIN",
+  projectId: "REPLACE_WITH_YOUR_PROJECT_ID",
+  storageBucket: "REPLACE_WITH_YOUR_STORAGE_BUCKET",
+  messagingSenderId: "REPLACE_WITH_YOUR_MESSAGING_SENDER_ID",
+  appId: "REPLACE_WITH_YOUR_APP_ID",
 };
 ```
 
